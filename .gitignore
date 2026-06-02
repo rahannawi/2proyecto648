@@ -1,0 +1,25 @@
+# Dependencias de Node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vscode/
+frontend/*.local
+
+# Maven y compilación de Java
+backend/target/
+backend/maven/
+
+# Ejecutables y Base de datos SQLite local
+backend/netinventory.db
+backend/*.exe
+backend/*.db
+backend/*.log
+backend/logs/
+
+# Archivos de editores
+.idea/
+.vscode/
+*.suo
+*.sln
+*.swp
+.DS_Store
